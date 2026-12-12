@@ -407,14 +407,7 @@ PyTorch patches: `_device_limits.py`, `streams.py`, `_pin_memory_utils.py`
 
 ## Context
 
-ostris/ai-toolkit is the most widely used open-source LoRA training
-framework. Thousands of people use it daily on consumer hardware.
-The default memory management is sequential.
-
-[ostris](https://github.com/ostris) requested this code for integration
-into the main repository. The ticket is open.
-
-This was built in Chernihiv, Ukraine — in a basement, under artillery
+This was built in Chernihiv, Ukraine  in a basement, under artillery
 fire, on an RTX 4090. No datacenter. No cluster. No team.
 
 The `# todo switch everything to proper mixed precision like this`
